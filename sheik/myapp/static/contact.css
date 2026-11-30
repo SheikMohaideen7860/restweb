@@ -1,0 +1,59 @@
+body 
+{
+  margin: 0;
+  background-image: url('japan.JPEG');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.menu-links
+{
+  text-align: right;
+  padding: 20px 100px;
+  font-size: 40px;
+}
+.menu-links a
+{
+  margin-left: 30px;
+  color: white;
+}
+h1
+{
+  font-size: 160px;
+  font-weight: bold;
+  font-style: oblique;
+  text-align: left;
+  line-height: 2;
+  color: white;
+  margin: 0 40px;
+}
+h2
+{
+  font-size: 60px;
+  font-weight: bold;
+  font-style: oblique;
+  text-align: left;
+  line-height: 2;
+  color: red;
+  margin: 0 40px;
+}
+h3
+{
+  font-size: 40px;
+  font-weight: bold;
+  font-style: oblique;
+  text-align: left;
+  line-height: 2;
+  color: mistyrose;
+  margin: 0 40px;
+}
+footer
+{
+    background: black;
+    color: white;
+    text-align: center;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+}
